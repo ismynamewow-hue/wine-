@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:09:43.385Z",
+ "updated": "2026-12-17T03:23:45.957Z",
  "sources": {
   "investingLive /feed": 12,
   "Federal Reserve /feeds/press_all.xml": 12,
@@ -12,11 +12,182 @@
  },
  "items": [
   {
-   "id": "2qh09e",
-   "title": "Apollo and Goldman discuss new way to fund Nvidia chip purchases: who holds the risk?",
-   "link": "https://investinglive.com/stocks/apollo-and-goldman-discuss-new-way-to-fund-nvidia-chip-purchases-who-holds-the-risk/",
-   "summary": "A workable structure would support Nvidia by widening the group of customers able to place large orders, and could ease pressure on heavily indebted neoclouds. Credit markets may be the better guide than share prices:…",
-   "published": "2026-12-16T22:52:53.000Z",
+   "id": "1a1auoj",
+   "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "published": "2026-12-17T02:58:08.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "c4nim2",
+   "title": "AI finds a new route to Bitcoin's private keys, but it is far slower than the old one",
+   "link": "https://investinglive.com/cryptocurrency/ai-finds-a-new-route-to-bitcoin-s-private-keys-but-it-is-far-slower-than-the-old-one/",
+   "summary": "The paper arrived with Bitcoin already under pressure, trading around $43,000 on Wednesday, with Ethereum near $1,320. US spot Bitcoin ETFs had lost nearly $780 million over the four sessions to Tuesday, so flows and…",
+   "published": "2026-12-17T02:51:48.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "wjg37d",
+   "title": "Copper rises from a one-year low: is 'Dr Copper' still warning of a slowdown?",
+   "link": "https://investinglive.com/commodities/copper-rises-from-a-one-year-low-is-dr-copper-still-warning-of-a-slowdown/",
+   "summary": "A lasting recovery would help mining shares and the currencies of copper exporters such as Chile and Peru, and could give the Australian dollar some support through better sentiment towards metals. This rise still…",
+   "published": "2026-12-17T02:10:17.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "ab2lfa",
+   "title": "Gold may have a renewed source of support: fear that AI could break encryption",
+   "link": "https://investinglive.com/commodities/gold-may-have-a-renewed-source-of-support-fear-that-ai-could-break-encryption/",
+   "summary": "Buying by individual investors can help to steady gold prices, but it is rarely enough on its own to outweigh a strong dollar and rising interest rates. Higher demand would be likely to show up first in sales of bars…",
+   "published": "2026-12-17T01:50:05.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "glrkj9",
+   "title": "US cable warned $1.2 billion of smuggled AI chips and hardware had reached China",
+   "link": "https://investinglive.com/stocks/us-cable-warned-1-2-billion-of-smuggled-ai-chips-and-hardware-had-reached-china/",
+   "summary": "Nvidia rose about 3% to around $123 on Wednesday, but the report appeared after the close, so Thursday is the first full US session in which investors can react. The stock was coming off its lowest close since May…",
+   "published": "2026-12-17T01:34:35.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "fee5zn",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "published": "2026-12-17T01:19:32.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "5bwaaq",
+   "title": "ECB set to lift rates to 2.75%, but is the third hike of 2026 also the last?",
+   "link": "https://investinglive.com/central-banks/ecb-set-to-lift-rates-to-2-75-but-is-the-third-hike-of-2026-also-the-last/",
+   "summary": "The main risk is in the guidance, because investors have already positioned for a quarter-point rise. Short-dated German bonds and the euro are likely to be the most sensitive to any signal on March. French and Italian…",
+   "published": "2026-12-17T01:17:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "18vlf9w",
+   "title": "PBOC sets USD/ CNY reference rate for today at 6.7087 (vs. estimate at 6.7241)",
+   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7087-vs-estimate-at-6-7241/",
+   "summary": "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here on this. Today's USD/CNY rate is the first time CNY has been set firmer than expected since March. PBOC injects 262.5…",
+   "published": "2026-12-17T01:16:23.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1q8rmye",
+   "title": "Australian unemployment falls to 4.8%, but 42,000 full-time jobs disappear",
+   "link": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/",
+   "summary": "The Australian dollar rose modestly, to around 0.6405 against the US dollar from about 0.6392 before the release. It had gone into the report at an 18-month low, so some of the gain may simply reflect traders closing…",
+   "published": "2026-12-17T01:07:32.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "gj04rh",
+   "title": "Anthropic to help pay interest on $5.25 billion data centre bond as yield nears 11%",
+   "link": "https://investinglive.com/stocks/anthropic-to-help-pay-interest-on-5-25-billion-data-centre-bond-as-yield-nears-11/",
+   "summary": "The sale sets a new reference point for AI project debt, and similar developers may now find it hard to borrow for much less. Companies with large building plans and weaker credit are the most exposed, while cash-rich…",
+   "published": "2026-12-17T00:45:11.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "ox9do9",
+   "title": "SEC staff says certain DeFi lending activities don’t require registration",
+   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+   "published": "2026-12-17T00:44:15.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1atbm45",
+   "title": "Australia jobs data: Unemployment rate 4.8% (expected 4.9%, prior 4.9%)",
+   "link": "https://investinglive.com/news/australia-jobs-data-unemployment-rate-4-8-expected-4-9-prior-4-9/",
+   "summary": "Australian November 2026 labour market report. Unemployment rate 4.8% expected 4.9%, prior 4.9% Employment change +17.9K expected +25.0K, prior -43.5K Full-time employment change -41.8K prior -2.9K Part-time employment…",
+   "published": "2026-12-17T00:31:23.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "6q96ei",
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "published": "2026-12-17T00:18:13.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "3ycf3y",
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.7241 – Reuters estimate",
+   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7241-reuters-estimate/",
+   "summary": "Earlier: China has moved five times to steady its stocks. The CSI 300 is back where it started --- The People’s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a…",
+   "published": "2026-12-17T00:15:59.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "1lgr5st",
+   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+   "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+   "published": "2026-12-17T00:10:30.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1xh7664",
+   "title": "Interest rate vote on knife-edge ahead of decision",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+   "published": "2026-12-17T00:07:29.000Z",
+   "source": "BBC Business",
+   "category": "economy"
+  },
+  {
+   "id": "1xtufp0",
+   "title": "Bank of England preview: a rise to 4.25% is favoured, but it could come down to one vote",
+   "link": "https://investinglive.com/central-banks/bank-of-england-preview-a-rise-to-4-25-is-favoured-but-it-could-come-down-to-one-vote/",
+   "summary": "With about three quarters of a rise already priced in, the pound has more to lose from a hold than to gain from a hike. The first move will probably follow the vote split, and the second the wording on 2027.…",
+   "published": "2026-12-17T00:02:20.000Z",
+   "source": "investingLive",
+   "category": "forex"
+  },
+  {
+   "id": "k8i6sh",
+   "title": "Robinhood joins crypto firms seeking US national bank charters",
+   "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+   "published": "2026-12-16T23:54:23.000Z",
+   "source": "Cointelegraph",
+   "category": "crypto"
+  },
+  {
+   "id": "1pgvx5j",
+   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+   "published": "2026-12-16T23:48:39.000Z",
+   "source": "CNBC Finance",
+   "category": "markets"
+  },
+  {
+   "id": "1apz03z",
+   "title": "China has moved five times to steady its stocks. The CSI 300 is back where it started",
+   "link": "https://investinglive.com/stock-market-update/china-has-moved-five-times-to-steady-its-stocks-the-csi-300-is-back-where-it-started/",
+   "summary": "Repeated support lowers the risk of a disorderly fall, but it may also cap rallies if investors expect state funds to sell into strength. Large, index-heavy companies and broad exchange-traded funds are the likeliest…",
+   "published": "2026-12-16T23:47:40.000Z",
    "source": "investingLive",
    "category": "forex"
   },
@@ -30,31 +201,13 @@
    "category": "markets"
   },
   {
-   "id": "2722zf",
-   "title": "Goldman sees a $25 billion race to bypass Hormuz by 2028, but can it be protected?",
-   "link": "https://investinglive.com/commodities/goldman-sees-a-25-billion-race-to-bypass-hormuz-by-2028-but-can-it-be-protected/",
-   "summary": "The forecast matters more for longer-dated oil contracts than for today's price. If traders believe the bypass will be built, later-dated Brent should carry less of a war premium, leaving front-month contracts to…",
-   "published": "2026-12-16T22:40:04.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "6q96ei",
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-   "published": "2026-12-16T22:33:13.000Z",
+   "id": "1u93580",
+   "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+   "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+   "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+   "published": "2026-12-16T22:31:12.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "1ual8qm",
-   "title": "Oil settles circa 3% higher as tanker attacks and a US stock draw trump surplus fears",
-   "link": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears/",
-   "summary": "Oil now carries a larger risk premium, and headlines from the Gulf are likely to move prices faster than supply and demand data. Brent's stronger gain than WTI fits a threat centred on Middle East exports rather than…",
-   "published": "2026-12-16T22:30:15.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1la066y",
@@ -75,24 +228,6 @@
    "category": "markets"
   },
   {
-   "id": "kwx2xl",
-   "title": "NZ GDP miss: kiwi falls and a former Labour candidate blames government policy",
-   "link": "https://investinglive.com/news/nz-gdp-miss-kiwi-falls-and-a-former-labour-candidate-blames-government-policy/",
-   "summary": "The kiwi's fall shows traders responding first to the growth miss rather than the stronger spending-based measure. The next move may depend on whether bank economists push back their forecasts for RBNZ rate rises,…",
-   "published": "2026-12-16T22:05:40.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "u8u2y",
-   "title": "New Zealand Q3 GDP grows just 0.3%, half the RBNZ's estimate, as Q2 is revised to zero",
-   "link": "https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/",
-   "summary": "New Zealand Q3 GDP rises 0.3% q/q, below the 0.5% expected GDP 0.3% q/q expected 0.5%, prior 0.0% (revised from 0.2%) GDP 1.7% y/y expected 2.1%, prior 2.3% (revised from 2.6%) Expenditure-based GDP 0.6% q/q expected…",
-   "published": "2026-12-16T21:48:59.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1y5olx4",
    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -100,24 +235,6 @@
    "published": "2026-12-16T21:44:46.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "migwey",
-   "title": "investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb",
-   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/",
-   "summary": "Nvidia eyes $17 billion Anthropic chip deal, but the stock is still below key levels Bitcoin technicals: Sellers break hourly support. Is $40,000 back in the cards? BofA highlights three things to watch for a bottom in…",
-   "published": "2026-12-16T21:30:39.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "1tinrq2",
-   "title": "Broadcom's unnamed fifth AI customer may have just been revealed (its SpaceX)",
-   "link": "https://investinglive.com/stocks/broadcom-s-unnamed-fifth-ai-customer-may-have-just-been-revealed-its-spacex/",
-   "summary": "Broadcom has the clearest potential gain, since a confirmed SpaceX project would strengthen the case for custom chips as a lasting source of growth. TSMC would benefit too, though one more order may matter less than…",
-   "published": "2026-12-16T21:28:54.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1x4eiz9",
@@ -147,15 +264,6 @@
    "category": "economy"
   },
   {
-   "id": "azcyik",
-   "title": "New Zealand GDP preview: a 0.5% rise may still fall short of the RBNZ's estimate",
-   "link": "https://investinglive.com/news/new-zealand-gdp-preview-a-0-5-rise-may-still-fall-short-of-the-rbnz-s-estimate/",
-   "summary": "The gap between market and central bank forecasts makes an in-line GDP number less neutral than it looks. A result of 0.6% or better would support the case for a February rate rise and could give a heavily sold kiwi…",
-   "published": "2026-12-16T21:14:45.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "1c5ztt2",
    "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
    "link": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
@@ -163,15 +271,6 @@
    "published": "2026-12-16T20:59:39.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "1spg1dp",
-   "title": "AUDUSD falls to its lowest level since 2025. NZDUSD trades to a low going back to 2009.",
-   "link": "https://investinglive.com/technical-analysis/audusd-falls-to-its-lowest-level-since-2025-nzdusd-trades-to-a-low-going-back-to-2009/",
-   "summary": "The AUDUSD fell to a low of 0.6376 today, while the NZDUSD extended to a low of 0.5315. That takes the Aussie to its lowest level going back to 2025 and the kiwi to its lowest level since March 2009. What is driving…",
-   "published": "2026-12-16T20:43:18.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "16yi55m",
@@ -183,33 +282,6 @@
    "category": "crypto"
   },
   {
-   "id": "1pgvx5j",
-   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-   "published": "2026-12-16T20:13:36.000Z",
-   "source": "CNBC Finance",
-   "category": "markets"
-  },
-  {
-   "id": "62wrfn",
-   "title": "Nvidia eyes $17 billion Anthropic chip deal, but the stock is still below key levels",
-   "link": "https://investinglive.com/stocks/nvidia-eyes-17-billion-anthropic-chip-deal-but-the-stock-is-still-below-key-levels/",
-   "summary": "The FT is reporting that Nvidia is close to a $17B chip sale to Anthropic as part of a financing deal. The proposed $17 billion chip sale is a positive for Nvidia’s sales outlook and would give Anthropic more computing…",
-   "published": "2026-12-16T19:27:15.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
-   "id": "fee5zn",
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "published": "2026-12-16T19:05:16.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "1wwwmf0",
    "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
    "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
@@ -217,15 +289,6 @@
    "published": "2026-12-16T18:58:28.000Z",
    "source": "The Guardian Business",
    "category": "economy"
-  },
-  {
-   "id": "1je66xw",
-   "title": "Bitcoin technicals: Sellers break hourly support. Is $40,000 back in the cards?",
-   "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-break-hourly-support-is-40-000-back-in-the-cards/",
-   "summary": "Bitcoin traded as high as $126,272 in October 2025. At the start of December, the price traded as low as $40,782 on Bitstamp. That’s a decline of $85,490, or 67.7%, in about 14 months. That is a big move. Buyers pushed…",
-   "published": "2026-12-16T18:57:51.000Z",
-   "source": "investingLive",
-   "category": "forex"
   },
   {
    "id": "1hj7d6",
@@ -246,15 +309,6 @@
    "category": "crypto"
   },
   {
-   "id": "1kcrzlv",
-   "title": "RBC cardholder data shows an acceleration in Canadian consumer spending",
-   "link": "https://investinglive.com/news/rbc-cardholder-data-shows-an-acceleration-in-canadian-consumer-spending/",
-   "summary": "Where are Canadians getting all this money? I've been increasingly impressed with the resilience of the Canadian economy in the past few months but the latest RBC consumer spending tracker is something else. RBC…",
-   "published": "2026-12-16T17:58:52.000Z",
-   "source": "investingLive",
-   "category": "forex"
-  },
-  {
    "id": "18kktfj",
    "title": "Two arrested in fraud investigation at Evri",
    "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
@@ -271,15 +325,6 @@
    "published": "2026-12-16T16:24:15.000Z",
    "source": "Cointelegraph",
    "category": "crypto"
-  },
-  {
-   "id": "zk8m3l",
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-   "published": "2026-12-16T14:30:12.000Z",
-   "source": "BBC Business",
-   "category": "economy"
   },
   {
    "id": "m17spq",
@@ -318,15 +363,6 @@
    "category": "crypto"
   },
   {
-   "id": "86fxuq",
-   "title": "Why cyber hacking is helping revive technology many thought obsolete",
-   "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
-   "summary": "A family business is helping Kodak's return to the international microfilm market.",
-   "published": "2026-12-16T12:39:36.000Z",
-   "source": "BBC Business",
-   "category": "economy"
-  },
-  {
    "id": "ah8x0v",
    "title": "What is happening to UK prices?",
    "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -342,15 +378,6 @@
    "summary": "Lemme, which the reality TV star co-founded in 2022, is bought by German rival The Quality Group Business live – latest updates The reality TV star Kourtney Kardashian Barker has sold her Lemme vitamin and supplement…",
    "published": "2026-12-16T12:25:49.000Z",
    "source": "The Guardian Business",
-   "category": "economy"
-  },
-  {
-   "id": "1rzye3o",
-   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-   "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-   "published": "2026-12-16T12:01:59.000Z",
-   "source": "BBC Business",
    "category": "economy"
   },
   {
@@ -381,15 +408,6 @@
    "category": "crypto"
   },
   {
-   "id": "1d6gsbs",
-   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-   "published": "2026-12-16T10:05:34.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
-  },
-  {
    "id": "1sl0szn",
    "title": "Announcement of the publication of the Governor's interview transcript",
    "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
@@ -406,15 +424,6 @@
    "published": "2026-12-16T09:11:30.000Z",
    "source": "BBC Business",
    "category": "economy"
-  },
-  {
-   "id": "bofsc0",
-   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-   "published": "2026-12-16T08:43:09.000Z",
-   "source": "Cointelegraph",
-   "category": "crypto"
   },
   {
    "id": "1me3jyo",
@@ -496,15 +505,6 @@
    "published": "2026-12-15T00:06:26.000Z",
    "source": "CNBC Finance",
    "category": "markets"
-  },
-  {
-   "id": "bvnqnp",
-   "title": "Will the Nvidia scandal help rival chip makers?",
-   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-   "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-   "published": "2026-12-15T00:03:13.000Z",
-   "source": "BBC Business",
-   "category": "economy"
   },
   {
    "id": "18huj4z",
